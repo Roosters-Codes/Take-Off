@@ -1,0 +1,14 @@
+[package]
+name = "take-off"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "take-off"
+
+[dependencies]
+lopdf = "0.32"
+rfd = "0.15"
+eframe = "0.31"
+dirs = "5"
+pdfium-render = { version = "0.8", features = ["image"] }
